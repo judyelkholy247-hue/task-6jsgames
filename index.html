@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAME</title>
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <section class="hero-section">
+        <div class="overlay"></div>
+    </section>
+
+    <nav id="mainNav" class="custom-navbar navbar navbar-expand-lg">
+        <div class="container d-flex justify-content-between align-items-center h-100">
+
+            <a class="logo-brand text-white d-flex align-items-center" href="#">
+                <div class="logo-icon">
+                    <img src="imgweather1 (1).png" alt="Logo">
+                </div>
+                <span class="fs-4">GAME REVIEWS</span>
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarFilters" aria-controls="navbarFilters" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+
+
+            <div class="collapse navbar-collapse" id="navbarFilters">
+                <div class="filters ms-auto d-flex gap-3" id="filtersRow">
+                    <a class="filter-link active" data-genre="mmorpg" href="#">MMORPG</a>
+                    <a class="filter-link" data-genre="shooter" href="#">SHOOTER</a>
+                    <a class="filter-link" data-genre="sailing" href="#">SAILING</a>
+                    <a class="filter-link" data-genre="permadeath" href="#">PERMADEATH</a>
+                    <a class="filter-link" data-genre="superhero" href="#">SUPERHERO</a>
+                    <a class="filter-link" data-genre="pixel" href="#">PIXEL</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+
+
+    <div id="homePage" class="container py-5">
+        <div class="row" id="gamesRow">
+
+        </div>
+    </div>
+
+    <div id="detailsPage" class="d-none"> <button id="btnBack" class="btn btn-outline-light d-none">← </button>
+
+        <div class="container py-5" id="detailsContent">
+        </div>
+    </div>
+
+
+
+
+    </div>
+    </section>
+
+    </main>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/UI.JS" defer></script>
+    <script src="js/DETAILS.JS" defer></script>
+    <script src="js/main.js" defer></script>
+
+</body>
+
+</html>
